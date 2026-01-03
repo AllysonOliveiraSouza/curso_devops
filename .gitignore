@@ -1,0 +1,14 @@
+# Ignorar arquivos sensíveis e temporários
+
+/aula_37/app-js/dist
+/aula_37/app-js/node_modules
+/aula_37/app-js/.env
+/aula_37/app-js/*.env
+/aula_37/app-js/*.logs
+
+# Ignorar outros arquivos
+
+.DS_Store
+*.tgz
+
+# Verificar se o dockerfile vai também, nesse exemplo, vai
